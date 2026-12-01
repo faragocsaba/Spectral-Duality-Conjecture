@@ -10,4 +10,4 @@ where $\int\_{\mathrm{Ran}(\mathcal{X})}$ denotes factorization homology over th
 
 **Corollary (Quantum-Arithmetic Ramification Bound):** If the motivic $L$-function $L(\mathcal{M}, s)$ at the generic point of the scheme $\mathcal{X}$ admits a non-trivial Galois deformation within the critical strip, then the kernel of the aforementioned equivalence vanishes if and only if, for all $k \in \mathbb{N}$, the torsion-free part of the Milnor $K$-groups $\mathrm{K}\_n^{\mathrm{Milnor}}(\mathcal{X})$ is bounded above by the $\mathrm{BB}(k)$-th iterated exponential height function, and the rank of the Bloch–Kato Selmer group $\mathrm{Sel}\_{\mathrm{BK}}(\mathcal{X}, \rho\_\ell)$ equals the Euler characteristic of the homologically trivial Chow group $\mathrm{Ch}^n(\mathcal{X})\_{\mathrm{hom}}$.
 
-*Note: The conjecture remains open in general; to date, it has been proven strictly for the empty set $\mathcal{X} = \emptyset$.*
+*Note:* The conjecture remains open in general; to date, it has been proven strictly for the empty set $\mathcal{X} = \emptyset$.
